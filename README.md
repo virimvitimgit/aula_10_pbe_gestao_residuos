@@ -40,3 +40,10 @@ OBS.: Caso queira atualizar alguma informação o código ou alterar algo, você
 
 ### Resíduos
 
+![alt text](docs/Excluir_oco_1.png)
+
+![alt text](docs/excluir_oco_2.png)
+
+![alt text](docs/oco_buscar.png)
+
+![alt text](docs/oco_listar.png)

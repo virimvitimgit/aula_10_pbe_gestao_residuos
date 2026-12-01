@@ -1,9 +1,9 @@
 const con = require("../config/db")
 
-const cadastrar = async ({ local, tipoResiduo, nivelRisco, status }) => {
+const cadastrar = async ({ usuarioId, local, tipoResiduo, nivelRisco, status }) => {
     const [resultado] = await con.query(
-        "INSERT INTO ocorrencia VALUES (DEFAULT, ?, ?, ?, ?)",
-        [local, tipoResiduo, nivelRisco, status]
+        "INSERT INTO ocorrencia VALUES (DEFAULT, ?, ?, ?, ?, ?)",
+        [usuarioId, local, tipoResiduo, nivelRisco, status]
     )
     return {
         id: resultado.insertId,
